@@ -55,6 +55,20 @@ public class Task {
 		this.done = false;
 	}
 
+	public void update(String title, String description, LocalDate dueDate) {
+		this.title = title;
+		this.description = description;
+		this.dueDate = dueDate;
+	}
+
+	public void markAsDone() {
+		this.done = true;
+	}
+
+	public void markAsPending() {
+		this.done = false;
+	}
+
 	public Long getId() {
 		return id;
 	}
